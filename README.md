@@ -4,7 +4,9 @@ A modern, responsive web-based image editor with real-time filter adjustments an
 
 ## Screenshot
 
-![Image Editor](./screenshot.png)
+
+<img width="1893" height="933" alt="image" src="https://github.com/user-attachments/assets/1f97e9d8-6779-4d0a-8210-4fd63fdfb1ce" />
+
 
 ## Features
 
