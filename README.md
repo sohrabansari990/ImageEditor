@@ -1,16 +1,50 @@
-# React + Vite
+﻿# Image Editor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web-based image editor with real-time filter adjustments and preset effects.
 
-Currently, two official plugins are available:
+## Screenshot
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Image Editor](./screenshot.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Real-time Filters**: Adjust brightness, contrast, saturation, blur, hue rotation, grayscale, sepia, opacity, and invert
+- **Filter Presets**: Quick preset options (Normal, Warm, Cool, Vintage, SoftBlur)
+- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
+- **Download Edited Images**: Export your edited images as PNG
+- **Reset Functionality**: Quickly reset all filters to default values
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** - UI framework
+- **Tailwind CSS** - Styling
+- **Canvas API** - Image rendering and filtering
+- **Context API** - State management
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## Usage
+
+1. Click "Choose Image" to upload an image
+2. Use the filter sliders to adjust the image
+3. Select a preset for quick effects
+4. Click "Download" to save your edited image
+5. Click "Delete" to clear the image and reset filters
+
+## Responsive Design
+
+- **Mobile** (< 640px): Vertical stacked layout with optimized touch targets
+- **Tablet** (640px - 1024px): Intermediate layout with proper spacing
+- **Desktop** (> 1024px): Side-by-side layout with full-height canvas
+
+## Highlights
+
+ Touch-friendly interface
+ Mobile-optimized scrollable filter panel
+ Live preview of all adjustments
+ Fast and smooth performance
